@@ -25,12 +25,16 @@ class Saludo:
         print(dato_mensaje)
 # ***************** codigo Principal ******************
 texto = "hola Usuario "
+texto2 = "reerer"
+
 obj_mensaje = Saludo(texto)
 aux_dato=obj_mensaje.tomar_nombre()
 obj_mensaje.hacer_mensaje(aux_dato)
 
-    
-
-
 
     
+
+
+
+    
+
